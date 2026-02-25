@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+
+}
+
+body {
+    background-color: #e0e0e0;
+}
+
+h1 {
+    color: #db1f1f;
+    text-align: center;
+    margin-top: 20px;
+    text-shadow: 4px 4px 4px #00000046;
+}
+
+a {
+    text-decoration: none;
+}
+
+h4 {
+    color: #1c1c1c;
+    margin: 2vh;
+    text-align: center;
+}
+
+h5 {
+    color: #c62828;
+    padding: 1vh 2vh 1vh 1vh;
+}
+
+p {
+    margin: 2vh;
+}
+

@@ -1,0 +1,82 @@
+
+.cards {
+ display: flex;
+ flex-direction: column;
+ margin-left: 8%;
+ margin-right: 8%;
+ 
+}
+
+.fileira {
+display: flex;
+}
+
+.card {
+margin: 4vh;
+padding: 12px;
+background-color: #ffffff;
+border-radius: 6%;
+width: 600px;
+height: 600px;
+max-height: 320px;
+margin-bottom: 10vh;
+box-shadow: 10px 10px 10px #7e7d7d41;
+}
+
+.comidas {
+ max-width: 120px;
+ max-height: 120px;
+ height: 130px;
+ width: 130px;
+ border-radius: 50%;   
+}
+
+.icone-carrinho {
+    max-width: 32px;
+}
+
+.opcoes {
+    color: rgb(255, 253, 208);
+}
+
+.comida {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    margin-top: -76px;
+}
+
+.desc {
+    height: 140px;
+
+}
+
+.adicionar {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    padding: 1vh;
+    margin: 1vh;
+    margin-bottom: 10vh;
+
+    > button {
+        margin: 6px;
+        padding: 0px 8px;
+        
+    }
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20vh;
+    margin: 4vh;
+    margin-bottom: 10vh;
+
+    > a {
+        background-color: rgba(160, 12, 12, 0.897);
+        border-radius: 13px;
+        padding: 4px;
+    }
+}
